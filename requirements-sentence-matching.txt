@@ -1,0 +1,9 @@
+# For "Dataset Creation/Sentence matching" only. Use a separate environment:
+# autoawq (which provides the `awq` module) does not work with the transformers version in
+# requirements.txt. Its maintainers last tested it with torch 2.6.0 and transformers 4.51.3.
+torch==2.6.0
+transformers==4.51.3
+autoawq==0.2.9
+accelerate
+huggingface_hub
+tqdm

@@ -1,0 +1,39 @@
+# Restricted data: never commit MedNLI (PhysioNet data use agreement)
+MedNLI_*.tsv
+mli_*.jsonl
+
+# Benchmark files that are not distributed with this repository
+cardio_*.tsv
+hard_cardio_*.tsv
+
+# OS, editor and Python files
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+.netrc
+
+# Logs, checkpoints, model weights and run outputs
+*.log
+logs/
+wandb/
+checkpoint*
+saved_outputs/
+best_models/
+prediction_results/
+unsloth_compiled_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
